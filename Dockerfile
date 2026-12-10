@@ -67,7 +67,7 @@ RUN if [ "$INSTALL_CALIBRE" = "1" ]; then \
 		apt-get update && apt-get install -y --no-install-recommends wget xz-utils xdg-utils zip \
 			libnss3 libxcomposite1 libxcursor1 libasound2 libatk1.0-0 libatk-bridge2.0-0 \
 			libcups2 libdrm2 libgbm1 libgtk-3-0 libxkbcommon0 libgl1 libegl1 libopengl0 \
-			libx11-6 libxext6 libxrender1 libxi6 libxinerama1 libxfixes3 libxdamage1 \
+			libx11-6 libxext6 libxrender1 libxi6 libxinerama1 libxfixes3 libxdamage1 libxkbfile1 \
 			libxrandr2 libxtst6 libxkbcommon-x11-0 libxcb-cursor0 \
 			&& rm -rf /var/lib/apt/lists/* && \
 		wget -q -O /tmp/calibre-installer.sh https://download.calibre-ebook.com/linux-installer.sh && \
